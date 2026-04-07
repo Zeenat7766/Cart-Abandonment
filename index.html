@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Cart Abandonment Dashboard</h1>
+        <p class="subtitle">Track customers, carts left behind, and recovery emails.</p>
+    </header>
+
+    <main class="container">
+        <section class="controls">
+            <div class="metrics">
+                <div class="metric">
+                    <div class="metric-value">12</div>
+                    <div class="metric-label">Abandoned Carts</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">$1,240</div>
+                    <div class="metric-label">Potential Recovery</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">7</div>
+                    <div class="metric-label">Emails Sent</div>
+                </div>
+            </div>
+            <div class="filters">
+                <input type="search" placeholder="Search customer or product" aria-label="Search" />
+                <select aria-label="Filter by email status">
+                    <option value="">All statuses</option>
+                    <option value="sent">Sent</option>
+                    <option value="not-sent">Not sent</option>
+                    <option value="opened">Opened</option>
+                </select>
+                <button class="btn">Refresh</button>
+            </div>
+        </section>
+
+        <section class="table-wrap">
+            <table class="dashboard-table">
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Contact</th>
+                        <th>Products Left</th>
+                        <th>Cart Value</th>
+                        <th>Last Updated</th>
+                        <th>Recovery Email</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Alice Johnson</td>
+                        <td>alice@example.com</td>
+                        <td>
+                            <ul class="product-list">
+                                <li>Wireless Headphones</li>
+                                <li>Phone Case</li>
+                            </ul>
+                        </td>
+                        <td>$129.99</td>
+                        <td>2025-12-20</td>
+                        <td><span class="status badge-sent">Sent</span></td>
+                        <td><button class="btn small">Resend</button></td>
+                    </tr>
+                    <tr>
+                        <td>Mark Robinson</td>
+                        <td>mark@example.com</td>
+                        <td>
+                            <ul class="product-list">
+                                <li>Running Shoes</li>
+                            </ul>
+                        </td>
+                        <td>$89.00</td>
+                        <td>2025-12-21</td>
+                        <td><span class="status badge-not-sent">Not sent</span></td>
+                        <td><button class="btn small">Send</button></td>
+                    </tr>
+                    <tr>
+                        <td>Sara Lee</td>
+                        <td>sara@example.com</td>
+                        <td>
+                            <ul class="product-list">
+                                <li>Yoga Mat</li>
+                                <li>Water Bottle</li>
+                                <li>Fitness Band</li>
+                            </ul>
+                        </td>
+                        <td>$59.50</td>
+                        <td>2025-12-22</td>
+                        <td><span class="status badge-opened">Opened</span></td>
+                        <td><button class="btn small">View</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="notes">
+            <h2>Suggested additional fields</h2>
+            <ul>
+                <li>Recovery attempt count</li>
+                <li>UTM / source of the user</li>
+                <li>Device and browser</li>
+                <li>Shipping estimate</li>
+                <li>Last activity (page visited)</li>
+            </ul>
+        </section>
+    </main>
+
+</body>
+
+</html>
